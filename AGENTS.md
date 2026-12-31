@@ -15,7 +15,8 @@ Asked for in a voice note on 2026-12-30; Sahir chose "private phone app, no logi
 - live: https://mahina.techlogs.co
 - deploy: `npm run to-site` copies `public/` into `~/Downloads/agentic-os/techlogs-site/apps/mahina`; commit and
   push that repo (ShayanShokat/techlogs-site, `main`) and its GitHub workflow publishes it. No Cloudflare login needed.
-- hosting: Shayan's Cloudflare account (owns techlogs.co), Worker `mahina`, static assets only. Shayan agreed on 2026-12-31.
+- hosting: Shayan's Cloudflare account (owns techlogs.co), Worker `mahina`. Shayan agreed on 2026-12-31.
+  Static files, plus `apps/mahina/worker.js` in that repo, which only redirects http to https.
 - old address: https://mahina.techlogs.workers.dev, in Sahir's own account, shows only the "moved" notice in `moved/`
   (`npm run deploy-notice`). Its `sw.js` replaces the app on phones that installed it there. No real data was ever saved there.
 - `js/cycle.js` predictions (pure) · `js/data.js` data shape and backup checks ·
