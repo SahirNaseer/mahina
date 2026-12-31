@@ -29,6 +29,9 @@ Asked for in a voice note on 2026-12-30; Sahir chose "private phone app, no logi
 - Real cycle data and backup files never go in this folder.
 - Ovulation is always shown as an estimate with a range and the "not contraception" line.
 - Build DOM with `h()`; never `innerHTML` with user text.
+- Every finished change goes to GitHub (`SahirNaseer/mahina`, `main`) in the same session, without asking: run
+  `npm test`, commit, push, then check GitHub has the commit. Sahir asked for this on 2027-01-01. The repo is public,
+  so check the diff for personal data first.
 - Changed anything in `public/`? Raise `VERSION` in `public/sw.js`, or phones keep the old copy.
 - Every text goes in `i18n.js` in both languages.
 - Do not change the web address after people start using it: saved data belongs to the address.
