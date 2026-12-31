@@ -9,6 +9,6 @@
     "test": "node --test tests/*.test.mjs",
     "icons": "node scripts/icons.mjs",
     "to-site": "node scripts/to-site.mjs",
-    "deploy": "npx wrangler@4 deploy"
+    "deploy-notice": "npx wrangler@4 deploy"
   }
 }
