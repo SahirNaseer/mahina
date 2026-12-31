@@ -12,9 +12,12 @@ Asked for in a voice note on 2026-12-30; Sahir chose "private phone app, no logi
 - Plain HTML/CSS/JS in `public/`, no build step, no dependencies.
 - run: `npm run dev` (http://localhost:4173)
 - test: `npm test`
-- deploy: `npm run deploy` (needs `npx wrangler login` once). Live: https://mahina.techlogs.workers.dev
-- hosting: Sahir's own Cloudflare account, free plan, static assets only; account subdomain `techlogs`
-  is shared by all future apps: `<app>.techlogs.workers.dev`. The techlogs.co domain is in a different account.
+- live: https://mahina.techlogs.co
+- deploy: `npm run to-site` copies `public/` into `~/Downloads/agentic-os/techlogs-site/apps/mahina`; commit and
+  push that repo (ShayanShokat/techlogs-site, `main`) and its GitHub workflow publishes it. No Cloudflare login needed.
+- hosting: Shayan's Cloudflare account (owns techlogs.co), Worker `mahina`, static assets only. Shayan agreed on 2026-12-31.
+- old address: https://mahina.techlogs.workers.dev, in Sahir's own account (`npm run deploy`). Keep it running, unchanged,
+  until Sahir confirms the phone's data was moved with a backup file.
 - `js/cycle.js` predictions (pure) · `js/data.js` data shape and backup checks ·
   `js/vault.js` encryption · `js/store.js` IndexedDB · `js/app.js` screens · `js/i18n.js` text
 
@@ -32,4 +35,5 @@ Asked for in a voice note on 2026-12-30; Sahir chose "private phone app, no logi
 ## Versions
 
 - v1.0.0 (tag, 2026-12-31): first release, live and installed on an Android phone; not yet tried on an iPhone.
+- 2026-12-31: v1.0.0 moved to mahina.techlogs.co (same files, new address).
 - Home folder: `~/Downloads/Mahina` (moved from `agentic-os/cycle-tracker` on 2026-12-31).

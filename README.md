@@ -1,6 +1,6 @@
 # Mahina
 
-A private period cycle tracker that installs on a phone like an app: https://mahina.techlogs.workers.dev
+A private period cycle tracker that installs on a phone like an app: https://mahina.techlogs.co
 
 - Next period, ovulation and fertile window, always with a likely range
 - Calendar 12 months ahead, daily log, cycle history
